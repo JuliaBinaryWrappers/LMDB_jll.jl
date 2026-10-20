@@ -2,20 +2,14 @@
 export liblmdb, mdb_copy, mdb_drop, mdb_dump, mdb_load, mdb_stat
 
 JLLWrappers.@generate_wrapper_header("LMDB")
-JLLWrappers.@declare_library_product(liblmdb, "liblmdb.so.1")
 JLLWrappers.@declare_executable_product(mdb_copy)
 JLLWrappers.@declare_executable_product(mdb_drop)
 JLLWrappers.@declare_executable_product(mdb_dump)
 JLLWrappers.@declare_executable_product(mdb_load)
 JLLWrappers.@declare_executable_product(mdb_stat)
+JLLWrappers.@declare_library_product(liblmdb, "liblmdb.so.1")
 function __init__()
     JLLWrappers.@generate_init_header()
-    JLLWrappers.@init_library_product(
-        liblmdb,
-        "lib/liblmdb.so",
-        RTLD_LAZY | RTLD_DEEPBIND,
-    )
-
     JLLWrappers.@init_executable_product(
         mdb_copy,
         "bin/mdb_copy",
@@ -39,6 +33,12 @@ function __init__()
     JLLWrappers.@init_executable_product(
         mdb_stat,
         "bin/mdb_stat",
+    )
+
+    JLLWrappers.@init_library_product(
+        liblmdb,
+        "lib/liblmdb.so",
+        RTLD_LAZY | RTLD_DEEPBIND,
     )
 
     JLLWrappers.@generate_init_footer()
