@@ -1,160 +1,160 @@
 [[LMDB]]
 arch = "aarch64"
-git-tree-sha1 = "cf7087f8d30c9440efd75000a0bff9ea6c02998a"
+git-tree-sha1 = "4881d3bcec4e4a8cdb34bba4f9e705c4758bb047"
 os = "macos"
 
     [[LMDB.download]]
-    sha256 = "e70f90945bc0b6eb0e689436cc28ff4bd8f98b462c1f3e99d88dec67cfba239b"
-    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.3+0/LMDB.v1.0.3.aarch64-apple-darwin.tar.gz"
+    sha256 = "321ff0be9a5be7ffd955fcd4271fac4f10ead3128ce20a7f1a0d90ffa5381e30"
+    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.aarch64-apple-darwin.tar.gz"
 [[LMDB]]
 arch = "aarch64"
-git-tree-sha1 = "831c927b6da263298fdb26effb348b3fcd6d4df8"
+git-tree-sha1 = "97f721de6c0e8752668c834fc19ff025965bc746"
 libc = "glibc"
 os = "linux"
 
     [[LMDB.download]]
-    sha256 = "6c6a238a0b4da874a372322916530db91b8958f06da6827118e0f703055bd031"
-    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.3+0/LMDB.v1.0.3.aarch64-linux-gnu.tar.gz"
+    sha256 = "bc22aa5471fddfdb7388fd94ab84b543a82883a3c5c3e9fdc40e4765971b429e"
+    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.aarch64-linux-gnu.tar.gz"
 [[LMDB]]
 arch = "aarch64"
-git-tree-sha1 = "23096f3c90545597ceba91b990adbc7ded1f45bb"
+git-tree-sha1 = "2cd894d59af2fd1f4e8d8af89647155daf0917be"
 libc = "musl"
 os = "linux"
 
     [[LMDB.download]]
-    sha256 = "d0f93ec8602fc73a312aea34f7f55d275988d47ff203a1faccbc962842dbc1f7"
-    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.3+0/LMDB.v1.0.3.aarch64-linux-musl.tar.gz"
+    sha256 = "2764b30b4960010d3735ff6063a446a8d74b61b42ec29c6773ee48e553d62946"
+    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.aarch64-linux-musl.tar.gz"
 [[LMDB]]
 arch = "aarch64"
-git-tree-sha1 = "af73baf4d614f58adccaca3e08484bd1d29238ef"
+git-tree-sha1 = "102827a151d8f5b1258173ee60f8136dd2216834"
 os = "freebsd"
 
     [[LMDB.download]]
-    sha256 = "0a3c29383320ab0faa9dcb76b9f304ad0ee2f57ff02df6c8494fc36c08744f0a"
-    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.3+0/LMDB.v1.0.3.aarch64-unknown-freebsd.tar.gz"
+    sha256 = "188ec48718449929106b7fce50895949253096a410f95d796628f22704bb2f33"
+    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.aarch64-unknown-freebsd.tar.gz"
 [[LMDB]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "56abde6fd3c9e6949ead2f83358b17d726a596ae"
+git-tree-sha1 = "aafc9cf769d6d46f91e1523351efa79d302bcc8c"
 libc = "glibc"
 os = "linux"
 
     [[LMDB.download]]
-    sha256 = "0fcd6e39c861320c3073e8345e7244cdd6fc4f028c4d6f78946a706b005ec1c8"
-    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.3+0/LMDB.v1.0.3.armv6l-linux-gnueabihf.tar.gz"
+    sha256 = "c6f509bed089b3fbd08167d6b5c3b7704632ced957ac7188237ae422c23f847f"
+    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.armv6l-linux-gnueabihf.tar.gz"
 [[LMDB]]
 arch = "armv6l"
 call_abi = "eabihf"
-git-tree-sha1 = "76529ea8be5504618f4ef745224795937a2c3a53"
+git-tree-sha1 = "58e2251f2392f1994773f36cdd6e487f63f81b63"
 libc = "musl"
 os = "linux"
 
     [[LMDB.download]]
-    sha256 = "c5ead7e866ca106f5852f7a702bafbd9cffa94f207341acf286e75fe156e68af"
-    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.3+0/LMDB.v1.0.3.armv6l-linux-musleabihf.tar.gz"
+    sha256 = "7a98917bed8bb65ee2187c428254be552cb38187349e6a7a7e71d7150658b8de"
+    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.armv6l-linux-musleabihf.tar.gz"
 [[LMDB]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "12ef12fee92720f975a85d3a8631c77ee8470dec"
+git-tree-sha1 = "9f233d7eb88994940844a9eb83634a6c93d26e56"
 libc = "glibc"
 os = "linux"
 
     [[LMDB.download]]
-    sha256 = "0d4558d36393c948b1ee6f05969e0a05c6cf782798c8c072a4ad8e6de9c77bdc"
-    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.3+0/LMDB.v1.0.3.armv7l-linux-gnueabihf.tar.gz"
+    sha256 = "c269cf586d8cbf81a756e5872e015c65ab954bcbf69564a0bcfa63b26d1e6bc0"
+    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.armv7l-linux-gnueabihf.tar.gz"
 [[LMDB]]
 arch = "armv7l"
 call_abi = "eabihf"
-git-tree-sha1 = "f49cd204e0e0d72dafd0b76921ba882b8bbe0ef5"
+git-tree-sha1 = "053ddfa01facf67091edab2a7a40c3a37c67b5c7"
 libc = "musl"
 os = "linux"
 
     [[LMDB.download]]
-    sha256 = "94ae00b298f8e08115d36cc7101360e5a69db4cb0e205d54b3c019d24c5442f5"
-    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.3+0/LMDB.v1.0.3.armv7l-linux-musleabihf.tar.gz"
+    sha256 = "d9e76f731411d8a1ba2f21b82887de5dfc235b777e5a771b26c867a1c153db84"
+    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.armv7l-linux-musleabihf.tar.gz"
 [[LMDB]]
 arch = "i686"
-git-tree-sha1 = "5463595875b8cff44ff4f610834983319c91e08e"
+git-tree-sha1 = "8e20870dfbf1cbddc71e425d0b73246cb6c2cedb"
 libc = "glibc"
 os = "linux"
 
     [[LMDB.download]]
-    sha256 = "f805f08e5de6708ab291088b24001aa7f4c1706373224951623054c31d5482f0"
-    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.3+0/LMDB.v1.0.3.i686-linux-gnu.tar.gz"
+    sha256 = "3afd87592f15edd297f06947d4775868ba63eba3541799f929715ea2424c5129"
+    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.i686-linux-gnu.tar.gz"
 [[LMDB]]
 arch = "i686"
-git-tree-sha1 = "20c8d810ca64e214607b619b0c47837c878bc71e"
+git-tree-sha1 = "b2c56b2826df64ab1bc8d2c2e8132fdcbf217dee"
 libc = "musl"
 os = "linux"
 
     [[LMDB.download]]
-    sha256 = "866024ce4491a649d1e59c321efb1cc60e9a898df3707fcb4b66e1b9281b6adb"
-    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.3+0/LMDB.v1.0.3.i686-linux-musl.tar.gz"
+    sha256 = "0e1da2f43cd37a758fa65e378f7cb1f06a6604800c83547d00546dd1ccb428e0"
+    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.i686-linux-musl.tar.gz"
 [[LMDB]]
 arch = "i686"
-git-tree-sha1 = "f449345f69b19950e64e12ba0f6c5a7b05d10a23"
+git-tree-sha1 = "6e28673947c6a8feeb6598d5cafdfe8baaa96ad3"
 os = "windows"
 
     [[LMDB.download]]
-    sha256 = "68185f04d0320fe3f9768efa7ff25b018f0f753bcd85286e92d2f69915291627"
-    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.3+0/LMDB.v1.0.3.i686-w64-mingw32.tar.gz"
+    sha256 = "8e8b43246a00b6892d467b22f7d709a8af55771c1586dee175ebef86ec6c7213"
+    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.i686-w64-mingw32.tar.gz"
 [[LMDB]]
 arch = "powerpc64le"
-git-tree-sha1 = "e06c487850e81d80044df425f33c1dd6cd14b6f0"
+git-tree-sha1 = "256100a835464cde09ec5562286169da9220a72f"
 libc = "glibc"
 os = "linux"
 
     [[LMDB.download]]
-    sha256 = "d3ab7ec94f9504c22aa7e46b9ce31c0a1b2cd7f802ee2a68e400820685f619dd"
-    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.3+0/LMDB.v1.0.3.powerpc64le-linux-gnu.tar.gz"
+    sha256 = "ec03825b8a69328f5a74da6407c68fdbd4a0ad7ece88eda3a07a1e7ffaeb23d4"
+    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.powerpc64le-linux-gnu.tar.gz"
 [[LMDB]]
 arch = "riscv64"
-git-tree-sha1 = "b78726943fba15813e020a4c25b1acd04b2d4a41"
+git-tree-sha1 = "088a6c3d85ff678bbed4b7bfeb2ebfe5f1fc50df"
 libc = "glibc"
 os = "linux"
 
     [[LMDB.download]]
-    sha256 = "731107dd0b818cd06f59d98210f1b1d57ea41b88261d638cf6086f625c95c2c7"
-    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.3+0/LMDB.v1.0.3.riscv64-linux-gnu.tar.gz"
+    sha256 = "8944309404f4c24e3c16c1ba6ce33cb104356e3e180a99868a942cf28d176ece"
+    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.riscv64-linux-gnu.tar.gz"
 [[LMDB]]
 arch = "x86_64"
-git-tree-sha1 = "229815c475e534d6c239f99e348d6f52a44eaa2b"
+git-tree-sha1 = "65192a248b4cf71f462735cabaaabb04b15586d5"
 os = "macos"
 
     [[LMDB.download]]
-    sha256 = "662c836e97df72f6d151090afd7356922439cd4762ace17285c807afdef7b1f7"
-    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.3+0/LMDB.v1.0.3.x86_64-apple-darwin.tar.gz"
+    sha256 = "d03342f7ac01332873a8cc8ca338e0edcd659360c1dd7b3e050fdcff9af6b37b"
+    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.x86_64-apple-darwin.tar.gz"
 [[LMDB]]
 arch = "x86_64"
-git-tree-sha1 = "9a3165f3e209c961dde814eb753dedae2350f28f"
+git-tree-sha1 = "a7da5d89649b7050fb2b3c93e8b7f5402c0cc798"
 libc = "glibc"
 os = "linux"
 
     [[LMDB.download]]
-    sha256 = "7feb0dbb92cd3cadc8a3f74f6995da5618a9e41de993cf4bf40c261f09c93c9a"
-    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.3+0/LMDB.v1.0.3.x86_64-linux-gnu.tar.gz"
+    sha256 = "3ff516dee51b14d781ed0a816067a92f686132c14f616f0d51df900790f12590"
+    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.x86_64-linux-gnu.tar.gz"
 [[LMDB]]
 arch = "x86_64"
-git-tree-sha1 = "2b430d98c371f36bc5036da9ab0926f3797b1ba6"
+git-tree-sha1 = "0f5418866fe1460a48a390fa7757cfc2b39f81bc"
 libc = "musl"
 os = "linux"
 
     [[LMDB.download]]
-    sha256 = "3675bbc6e4f554eb57cfb54f1580705524460a4fe2a5a84278a406fa9e1726bc"
-    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.3+0/LMDB.v1.0.3.x86_64-linux-musl.tar.gz"
+    sha256 = "98ea1c05433dcd40360c19bc07d79ac1a116fce47e1765f44a1444ce796e956c"
+    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.x86_64-linux-musl.tar.gz"
 [[LMDB]]
 arch = "x86_64"
-git-tree-sha1 = "a3e5d1137d8ff74bd2f6528e426a60a48e096ccc"
+git-tree-sha1 = "3007e064edaf2eb3e3a4807764f2323b61df22dd"
 os = "freebsd"
 
     [[LMDB.download]]
-    sha256 = "eae9d98b52f9844458e352f7e73600c213a2921302b477af614df0d8afdc7844"
-    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.3+0/LMDB.v1.0.3.x86_64-unknown-freebsd.tar.gz"
+    sha256 = "9d695b7d433f07c3431bdcb1be6ec056e98e8825a3ca67c70af0dbb6be262925"
+    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.x86_64-unknown-freebsd.tar.gz"
 [[LMDB]]
 arch = "x86_64"
-git-tree-sha1 = "413d2e14ad50de6c0162fbf2b0540fde1e5994eb"
+git-tree-sha1 = "348b0975b086a6f43cfa91e766c0992df158644c"
 os = "windows"
 
     [[LMDB.download]]
-    sha256 = "d2f2cd0a77c6b599719f8a13b3d9a45e6863d85b549391d92629d20b008345ae"
-    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.3+0/LMDB.v1.0.3.x86_64-w64-mingw32.tar.gz"
+    sha256 = "35e30f43a174af2711d0b29618432518a312d63d1d73ad9b03f8fcbb52aa01a4"
+    url = "https://github.com/JuliaBinaryWrappers/LMDB_jll.jl/releases/download/LMDB-v1.0.4+0/LMDB.v1.0.4.x86_64-w64-mingw32.tar.gz"
